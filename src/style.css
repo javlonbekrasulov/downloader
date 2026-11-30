@@ -1,0 +1,98 @@
+/* $names are filled in by theme.py from the current color theme. */
+
+@define-color accent_bg_color $accent;
+@define-color accent_fg_color $background;
+@define-color accent_color $accent;
+@define-color window_bg_color $background;
+@define-color window_fg_color $foreground;
+@define-color view_bg_color $background;
+@define-color view_fg_color $foreground;
+@define-color headerbar_bg_color $background;
+@define-color headerbar_fg_color $foreground;
+@define-color card_bg_color $lighter_background;
+@define-color card_fg_color $foreground;
+@define-color popover_bg_color $lighter_background;
+@define-color popover_fg_color $foreground;
+@define-color destructive_bg_color $red;
+@define-color error_color $red;
+@define-color success_color $green;
+@define-color warning_color $yellow;
+
+/* libadwaita 1.6+ reads these instead of the @define-color names above. */
+:root {
+  --accent-bg-color: $accent;
+  --accent-fg-color: $background;
+  --accent-color: $accent;
+  --window-bg-color: $background;
+  --window-fg-color: $foreground;
+  --view-bg-color: $background;
+  --view-fg-color: $foreground;
+  --headerbar-bg-color: $background;
+  --headerbar-fg-color: $foreground;
+  --headerbar-backdrop-color: $background;
+  --headerbar-border-color: $muted;
+  --headerbar-shade-color: transparent;
+  --card-bg-color: $lighter_background;
+  --card-fg-color: $foreground;
+  --card-shade-color: transparent;
+  --popover-bg-color: $lighter_background;
+  --popover-fg-color: $foreground;
+  --dialog-bg-color: $lighter_background;
+  --dialog-fg-color: $foreground;
+  --destructive-bg-color: $red;
+  --destructive-fg-color: $background;
+  --destructive-color: $red;
+  --error-color: $red;
+  --success-color: $green;
+  --warning-color: $yellow;
+  --border-color: alpha($foreground, 0.15);
+}
+
+window, window * { font-family: "$font", monospace; }
+
+headerbar { border-bottom: 1px solid alpha($foreground, 0.12); box-shadow: none; }
+.app-title { color: $accent; font-weight: 800; letter-spacing: 1px; }
+
+/* Square controls with a thin border. */
+button, entry, dropdown > button, list.boxed-list, list.boxed-list > row,
+progressbar trough, progressbar progress, popover > contents, tooltip { border-radius: 0; }
+
+button:not(.flat), entry, dropdown > button {
+  background: alpha($foreground, 0.04);
+  border: 1px solid alpha($foreground, 0.4);
+  box-shadow: none;
+}
+button:not(.flat):hover, dropdown > button:hover { background: alpha($foreground, 0.08); }
+button.flat:hover { background: alpha($foreground, 0.08); }
+button.cancel:hover { color: $red; background: alpha($red, 0.12); }
+
+button.suggested-action {
+  background: $accent;
+  color: $background;
+  border-color: $accent;
+  font-weight: 800;
+}
+button.suggested-action:hover { background: alpha($accent, 0.85); }
+
+entry:focus-within { border-color: $accent; outline: none; }
+entry.error { border-color: $red; }
+selection { background: $selection; }
+
+list.boxed-list {
+  background: transparent;
+  border: 1px solid alpha($foreground, 0.15);
+  box-shadow: none;
+}
+list.boxed-list > row { background: $lighter_background; }
+list.boxed-list > row:not(:last-child) { border-bottom: 1px solid alpha($foreground, 0.1); }
+
+progressbar trough { min-height: 6px; background: alpha($foreground, 0.1); }
+progressbar progress { min-height: 6px; background: $accent; }
+progressbar.success progress { background: $green; }
+progressbar.error progress { background: $red; }
+
+.status { color: $dark_foreground; }
+.status.success { color: $green; }
+.status.error { color: $red; }
+.folder { color: $dark_foreground; }
+statuspage image.icon { color: alpha($accent, 0.5); }

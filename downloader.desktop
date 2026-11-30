@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Downloader
+Comment=Download videos and audio with yt-dlp
+Exec=downloader
+Icon=folder-download
+Terminal=false
+Categories=AudioVideo;Network;
+StartupWMClass=io.github.javlonbekrasulov.Downloader
