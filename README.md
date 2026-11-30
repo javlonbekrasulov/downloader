@@ -1,6 +1,5 @@
 # Downloader
 ## Linux Desktop app for downloading videos and music, built with GTK4 and yt-dlp
-
 <p align="center">
  <img src="screen.png" width="500">
 </p>
