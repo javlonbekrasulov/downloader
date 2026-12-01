@@ -42,3 +42,7 @@ $ sudo pacman -Syu yt-dlp
 ```bash
 $ ./install.sh --uninstall
 ```
+
+### Themes:
+Default theme for is Tokyo Night
+If you are Omarchy Arch linux user, the app is theme adaptive
