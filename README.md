@@ -3,7 +3,9 @@
  <img src="screen.png" width="500">
 </p>
 
-### First install the dependencies (Arch):
+### First install the dependencies: 
+
+On Arch:
 ```bash
 $ sudo pacman -S --needed python-gobject gtk4 libadwaita yt-dlp ffmpeg mpv libnotify
 ```
