@@ -47,4 +47,4 @@ $ ./install.sh --uninstall
 
 ### Themes:
 Default app theme is Tokyo Night.
-If you are Omarchy Arch linux user, the app is theme adaptive
+If you are Arch Omarchy user, the app is theme adaptive
